@@ -1,0 +1,4 @@
+"Hwllo"
+"computer"
+"Hello"
+"Coputer"

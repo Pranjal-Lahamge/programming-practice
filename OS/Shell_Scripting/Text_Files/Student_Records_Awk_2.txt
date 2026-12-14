@@ -1,0 +1,5 @@
+101 Pranjal Computer 85 23
+102 Rahul IT 90 15
+103 Amit Computer 75 20
+104 Sneha Electronics 95 24
+105 Priya IT 88 15

@@ -1,0 +1,4 @@
+Ram
+Raju
+Ajay
+cat name.txt sort|sort.txt
